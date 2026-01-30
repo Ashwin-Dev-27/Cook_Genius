@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#ffffff</color>
+    <color name="text_color_black">#0B0909</color>
+    <color name="colorPrimary">#000000</color>
+    <color name="colorPrimaryDark">#000000</color>
+    <color name="colorAccent">#03DAC5</color>
+
+    <color name="color_white">#FFFFFF</color>
+    <color name="color_gray">#D3D3D3</color>
+    <color name="color_black">#000000</color>
+
+    <color name="color_home_bg">#9A979C</color>
+    <color name="color_favorite_bg">#444145</color>
+    <color name="color_chat_bg">#8CEDD9</color>
+    <color name="color_notification_bg">#80007F</color>
+    <color name="color_profile_bg">#0D5FFF</color>
+
+    <color name="text_color_white">#FBF8F8</color>
+    <color name="text_color_white_light">#E6C8C8</color>
+    <color name="button_color">#D96642</color>
+    <color name="border_color">#81F006</color>
+    <color name="unselected_item">#907A73</color>
+    <color name="selected_item">#5D4037</color>
+    <color name="bottom_bar">#FFCC80</color>
+
+    <!-- Primary Colors -->
+    <color name="primaryRed">#A45403</color>  <!-- Used in C62828 the top section and home tab -->
+    <color name="primaryOrange">#F57C00</color>  <!-- Used in the "Make Recipe" & measurement section -->
+    <color name="primaryBrown">#5D4037</color>  <!-- Used in the "Recipes" tab -->
+
+    <!-- Background Colors -->
+    <color name="backgroundLight">#FFF8E1</color>  <!-- Light cream background -->
+    <color name="backgroundDark">#3E2723</color>  <!-- Dark brown for some UI elements -->
+
+    <!-- Text Colors -->
+    <color name="textDark">#505050</color>  <!-- Dark text color -->
+    <color name="textLight">#FFFFFF</color>  <!-- White text for contrast -->
+
+    <!-- Accent Colors -->
+    <color name="accentYellow">#FFCC80</color>  <!-- Light orange/yellow accents -->
+    <color name="accentRed">#A45403</color>  <!-- Deeper red for highlights #D32F2F -->
+
+    <!-- Icon Colors -->
+    <color name="iconDark">#4E342E</color>  <!-- Dark brown for icons -->
+    <color name="iconLight">#FFEB3B</color>  <!-- Light yellow for highlights -->
+
+    <!--bot and user message -->
+    <color name="botMessage">#FBB143</color>
+    <color name="userMessage">#C16404</color>
+
+</resources>

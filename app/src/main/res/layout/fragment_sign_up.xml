@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:fillViewport="true"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center"
+        android:background="@color/accentYellow">
+
+
+        <!-- Logo -->
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/logo"
+            app:civ_border_color="@color/accentRed"
+            app:civ_border_width="2dp"
+            android:layout_marginTop="20dp"
+            android:contentDescription="App Logo"/>
+
+        <!-- Title -->
+
+
+        <!-- Sign Up Heading -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Cook Genius"
+            android:fontFamily="@font/adlam_display"
+            android:textColor="@color/primaryOrange"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardElevation="10dp"
+            app:cardCornerRadius="10dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical">
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sign Up Here"
+            android:textSize="18sp"
+            android:fontFamily="@font/adlam_display"
+            android:textStyle="bold"
+            android:textColor="@color/text_color_black"
+            android:layout_marginTop="15dp"/>
+
+        <!-- Name Input -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="10dp"
+            android:layout_marginTop="10dp">
+
+
+            <EditText
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:hint="  Name"
+                android:id="@+id/name"
+                android:background="@android:drawable/edit_text"
+                android:drawableStart="@drawable/person"
+                android:textColorHint="#FFC107"
+                android:padding="10dp"
+                android:textSize="16sp"/>
+        </LinearLayout>
+
+        <!-- Email Input -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="10dp"
+            android:layout_marginTop="10dp">
+
+            <EditText
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:hint="  Email"
+                android:id="@+id/email"
+                android:drawableStart="@drawable/email"
+                android:background="@android:drawable/edit_text"
+                android:textColorHint="#FFC107"
+                android:padding="10dp"
+                android:textSize="16sp"/>
+        </LinearLayout>
+
+        <!-- Password Input -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="10dp"
+            android:layout_marginTop="10dp">
+
+
+            <EditText
+                android:layout_width="0dp"
+                android:background="@android:drawable/edit_text"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:hint=" Password"
+                android:id="@+id/password"
+                android:drawableStart="@drawable/password"
+                android:drawableEnd="@drawable/eye_open"
+                android:textColorHint="#FFC107"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:inputType="textPassword"/>
+
+        </LinearLayout>
+        <!-- Password Input -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="10dp"
+            android:layout_marginTop="10dp">
+
+
+            <EditText
+                android:layout_width="0dp"
+                android:background="@android:drawable/edit_text"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:hint=" Conform Password"
+                android:id="@+id/passwordConform"
+                android:drawableStart="@drawable/password"
+                android:drawableEnd="@drawable/eye_open"
+                android:textColorHint="#FFC107"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:inputType="textPassword"/>
+
+        </LinearLayout>
+
+        <ProgressBar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:visibility="gone"
+            android:id="@+id/progressBar"/>
+        <!-- Create Account Button -->
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Create Account"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:layout_margin="20dp"
+            android:fontFamily="@font/adlam_display"
+            android:backgroundTint="@color/button_color"
+            android:textStyle="bold"
+            android:id="@+id/buttonSignIn"
+            android:layout_marginTop="45dp"/>
+
+        <!-- Already have an account? -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Already Have An Account? Click Here"
+            android:textSize="14sp"
+            android:layout_marginBottom="20dp"
+            android:id="@+id/already_account"
+            android:textColor="@color/primaryOrange"
+            android:layout_marginTop="20dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+</ScrollView>

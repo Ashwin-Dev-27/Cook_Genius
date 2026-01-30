@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/exploreFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.ExploreFragment"
+        android:label="fragment_explore"
+        tools:layout="@layout/fragment_explore" >
+
+        <action
+            android:id="@+id/action_exploreFragment_to_recipeDetailsFragment"
+            app:destination="@id/recipeDetailsFragment" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/favouriteFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.FavouriteFragment"
+        android:label="fragment_favourite"
+        tools:layout="@layout/fragment_favourite" >
+
+        <action
+            android:id="@+id/action_favouriteFragment_to_recipeDetailsFragment"
+            app:destination="@id/recipeDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.HomeFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home" >
+
+        <action
+            android:id="@+id/action_homeFragment_to_ingredient2RecipeFragment"
+            app:destination="@id/ingredient2RecipeFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_image2RecipeFragment"
+            app:destination="@id/image2RecipeFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_recipe2IngredientFragment"
+            app:destination="@id/recipe2IngredientFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_chatWithAIFragment"
+            app:destination="@id/chatWithAIFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_cup2GramFragment"
+            app:destination="@id/cup2GramFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_gramToCupFragment"
+            app:destination="@id/gramToCupFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_signInFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true"
+            app:destination="@id/signInFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/ingredient2RecipeFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.home_fragment.Ingredient2RecipeFragment"
+        android:label="fragment_ingredient2_recipe"
+        tools:layout="@layout/fragment_ingredient2_recipe" />
+    <fragment
+        android:id="@+id/image2RecipeFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.home_fragment.Image2RecipeFragment"
+        android:label="fragment_image2_recipe"
+        tools:layout="@layout/fragment_image2_recipe" />
+    <fragment
+        android:id="@+id/recipe2IngredientFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.home_fragment.Recipe2IngredientFragment"
+        android:label="fragment_recipe2_ingredient"
+        tools:layout="@layout/fragment_recipe2_ingredient" />
+    <fragment
+        android:id="@+id/chatWithAIFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.home_fragment.ChatWithAIFragment"
+        android:label="fragment_chat_with_a_i"
+        tools:layout="@layout/fragment_chat_with_a_i" />
+    <fragment
+        android:id="@+id/cup2GramFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.measurement_fragments.Cup2GramFragment"
+        android:label="Cup2GramFragment" />
+    <fragment
+        android:id="@+id/gramToCupFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.measurement_fragments.GramToCupFragment"
+        android:label="GramToCupFragment" />
+    <fragment
+        android:id="@+id/recipeDetailsFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.explore.RecipeDetailsFragment"
+        android:label="fragment_recipe_details"
+        tools:layout="@layout/fragment_recipe_details" >
+        <action
+            android:id="@+id/action_recipeDetailsFragment_to_ingredientsFragment"
+            app:destination="@id/ingredientsFragment" />
+        <action
+            android:id="@+id/action_recipeDetailsFragment_to_directionsFragment"
+            app:destination="@id/directionsFragment" />
+        <action
+            android:id="@+id/action_recipeDetailsFragment_to_equipmentsFragment"
+            app:destination="@id/equipmentsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/ingredientsFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.explore.IngredientsFragment"
+        android:label="fragment_directions"
+        tools:layout="@layout/fragment_directions" >
+        <argument
+            android:name="position"
+            app:argType="integer" />
+    </fragment>
+    <fragment
+        android:id="@+id/equipmentsFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.explore.EquipmentsFragment"
+        android:label="EquipmentsFragment" />
+    <fragment
+        android:id="@+id/directionsFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.explore.DirectionsFragment"
+        android:label="DirectionsFragment" />
+    <fragment
+        android:id="@+id/signInFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.auth.SignInFragment"
+        android:label="fragment_sign_in"
+        tools:layout="@layout/fragment_sign_in" >
+        <action
+            android:id="@+id/action_signInFragment_to_signUpFragment"
+            app:destination="@id/signUpFragment" />
+        <action
+            android:id="@+id/action_signInFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true"/>
+
+    </fragment>
+    <fragment
+        android:id="@+id/signUpFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.auth.SignUpFragment"
+        android:label="SignUpFragment" >
+        <action
+            android:id="@+id/action_signUpFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true"/>
+        <action
+            android:id="@+id/action_signUpFragment_to_signInFragment"
+            app:destination="@id/signInFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/walkthroughContainerFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.walk_through.WalkthroughContainerFragment"
+        android:label="fragment_walkthrough_container"
+        tools:layout="@layout/fragment_walkthrough_container" >
+
+        <action
+            android:id="@+id/action_walkthroughContainerFragment_to_signInFragment"
+            app:destination="@id/signInFragment"
+            />
+    </fragment>
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.splash.SplashFragment"
+        android:label="fragment_splash"
+        tools:layout="@layout/fragment_splash" >
+        <action
+            android:id="@+id/action_splashFragment_to_walkthroughContainerFragment"
+            app:destination="@id/walkthroughContainerFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true"/>
+        <action
+            android:id="@+id/action_splashFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true"/>
+    </fragment>
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.niteshdigital.cookgenius.ui_main.profile.ProfileFragment"
+        android:label="fragment_profile"
+        tools:layout="@layout/fragment_profile" />
+</navigation>

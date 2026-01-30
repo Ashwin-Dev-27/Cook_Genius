@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_gravity="center"
+    android:gravity="center"
+    android:background="@color/accentYellow"
+    android:layout_height="match_parent"
+    tools:context=".ui_main.walk_through.WalkthroughFragment">
+
+    <!-- Tagline Text -->
+    <TextView
+        android:id="@+id/tvTagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="@color/primaryOrange"
+        android:textAlignment="center"
+        app:layout_constraintTop_toBottomOf="@id/imageView"
+        app:layout_constraintStart_toStartOf="parent"
+        android:fontFamily="@font/adlam_display"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:padding="16dp"/>
+    <!-- Tagline Text -->
+    <TextView
+        android:id="@+id/tvBriefLine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:layout_margin="5dp"
+        android:textColor="@color/primaryOrange"
+        android:textAlignment="center"
+        android:fontFamily="@font/adlam_display"
+        app:layout_constraintTop_toBottomOf="@id/imageView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:padding="16dp"/>
+
+    <!-- Walkthrough Image -->
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/imageView"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_marginTop="10dp"
+        android:scaleType="fitCenter"
+        app:strokeColor="@color/accentRed"
+        app:strokeWidth="2dp"
+        app:shapeAppearanceOverlay="@style/RoundedImage"
+        app:layout_constraintBottom_toTopOf="@id/tvTagline"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+</LinearLayout>

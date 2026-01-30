@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "901059879718",
+    "project_id": "cookgenius-1f367",
+    "storage_bucket": "cookgenius-1f367.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:901059879718:android:2a5f00ba9fa084654857e7",
+        "android_client_info": {
+          "package_name": "com.niteshdigital.cookgenius"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDsN9JLea-La3hs-Yl7FRphjvLmPa1AHo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
